@@ -1,6 +1,6 @@
 # Calendar Admin
 
-[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?category=Integration&repository=hass-calendar-admin&owner=pallemannen)
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=pallemannen&repository=hass-calendar-admin&category=integration)
 
 Hass Calendar Admin is a replacement for the stock Calendar sidebar panel
 provided by Home Assistant, with some additional features that the
@@ -40,10 +40,10 @@ instead.)
 
 ## Install
 
-Calendar Admin is in the default HACS store.
+Calendar Admin is in the catalog of the [Marketplace](https://www.home-assistant.io/integrations/marketplace/).
 
-1. Click the button above, or open HACS and search for **Calendar Admin**.
-2. **Download** it, then restart Home Assistant.
+1. Click the button above, or go to **Settings → Marketplace** and search for **Calendar Admin**.
+2. Install it, then restart Home Assistant.
 3. Add the integration (no fields to fill in):
 
    [![Open your Home Assistant instance and start setting up a new integration.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=ha_calendar_admin)
@@ -65,12 +65,12 @@ Calendar Admin is in the default HACS store.
 
 ## Uninstall
 
-Settings → Devices & Services → Calendar Admin → delete. Then remove it via
-HACS.
+Settings → Devices & Services → Calendar Admin → delete. Then uninstall it
+in the Marketplace.
 
-## HACS
+## Home Assistant before 2026.11
 
-More info about HACS can be found at https://www.hacs.xyz/
+The Marketplace came with Home Assistant 2026.11, where it replaces HACS. On an older version, install this with [HACS](https://www.hacs.xyz/) instead.
 
 ## CREDITS
 
